@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FEDERAL POLYTECHNIC AYEDE</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="icon" href="img/logo.png" type="image/x-icon" />
+  <style>
+    /* Reset some default styles */
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f6f8f9;
+      color: #333;
+    }
+    
+    /* Animation for background image */
+    @keyframes zoomIn {
+      0% {
+        background-size: 100% 100%;
+      }
+      100% {
+        background-size: 110% 110%;
+      }
+    }
+    
+    @keyframes zoomOut {
+      0% {
+        background-size: 110% 110%;
+      }
+      100% {
+        background-size: 100% 100%;
+      }
+    }
+    /* Header */
+    header {
+      background-color: #004d00;
+      padding: 10px 20px;
+      color: #f6e27f;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: #f6e27f;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+      color: #a8d5ba;
+    }
+    /* Hero Section */
+    .hero {
+      background: url('http://localhost/cms/img/c2.jpg') center center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #f6e27f;
+      text-shadow: 1px 1px 3px #003300;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    /* Main Content */
+    main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .content-section {
+      flex: 1 1 45%;
+      background: white;
+      border: #003300;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 77, 0, 0.1);
+    }
+    .content-section h2 {
+      color: #004d00;
+      margin-bottom: 15px;
+    }
+    .content-section p {
+      line-height: 1.6;
+    }
+    /* Login Form */
+    .login-form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 77, 0, 0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+    .login-form h2 {
+      color: #004d00;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .login-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+      color: #004d00;
+    }
+    .login-form input[type="text"],
+    .login-form input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #a8d5ba;
+      border-radius: 4px;
+      font-size: 1rem;
+    }
+    .login-form button {
+      width: 100%;
+      padding: 10px;
+      background-color: #4caf50;
+      border: none;
+      color: white;
+      font-size: 1.1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .login-form button:hover {
+      background-color: #388e3c;
+    }
+    .login-form .forgot-password {
+      text-align: right;
+      margin-top: -10px;
+      margin-bottom: 10px;
+    }
+    .login-form .forgot-password a {
+      color: #004d00;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .login-form .forgot-password a:hover {
+      text-decoration: underline;
+    }
+    /* Footer */
+    footer {
+      background-color: #004d00;
+      color: #f6e27f;
+      text-align: center;
+      padding: 15px 20px;
+      margin-top: 40px;
+      font-weight: 600;
+      border-top: 3px solid #a8d5ba;
+    }
+    /* Responsive */
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+      .content-section {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo" style="display: flex; align-items: center; gap: 10px;">
+      <img src="img/logo.png" alt="Federal Polytechnic Ayede" style="height: 50px; width: auto;" />
+      Federal Polytechnic Ayede
+    </div>
+    <nav>
+      <ul>
+        <li><a href="http://localhost/Complaint Management System/users/">User Login</a></li>
+        <li><a href="http://localhost/Complaint Management System/users/registration.php">User Registration</a></li>
+        <li><a href="http://localhost/Complaint Management System/admin/">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="heroCarousel" class="carousel slide hero" data-ride="carousel" data-interval="5000">
+   
+<div class="carousel-inner" role="listbox">
+<div class="carousel-item active" style="position: relative; height: 400px; background-size: cover; background-position: center; border: #f6e27f; background-image: url('img/FPA_BUILDING.jfif'); animation: zoomIn 10s ease-in-out infinite alternate;">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 77, 0, 0.4);"></div>
+        <div class="carousel-caption d-none d-md-block" style="text-align: center;">
+          <h1 style="font-size: 4.5rem; font-weight: bold;">Welcome to Federal Polytechnic Ayede</h1>
+          <h1 style="font-size: 4.5rem; font-weight: bold; margin: 0 auto;">Complaint platform</h1>
+          </div>
+      </div>
+
+<div class="carousel-item" style="position: relative; height: 400px; background-size: cover; background-position: center; border: #f6e27f; background-image: url('student-campus.jpg');">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 77, 0, 0.4);"></div>
+  <div class="carousel-caption d-none d-md-block">
+    <h2 style="font-size: 3rem; font-weight: bold;">Student Life at Federal Polytechnic Ayede</h2>
+  </div>
+</div>
+
+    Controls
+    <a class="carousel-control-prev" href="#heroCarousel" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      
+    </a>
+    <a class="carousel-control-next" href="#heroCarousel" role="button" data-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      
+    </a>
+  </section>
+
+  <main>
+    <section class="content-section">
+      <h2 style="text-align: center;">File Complaints Easily</h2>
+      <p style="text-align: center;">To ensure every voice is heard and every issue is addressed promptly,
+         we encourage all students to lodge their complaints online through our
+          official complaint platform. This system is fast, confidential, and designed 
+          to connect you directly with the appropriate departments for a quick and effective
+           response.</p>
+    </section>
+
+    <section class="login-form">
+      <h2>Student Login</h2>
+      <form method="post" action="users/index.php">
+        <label for="username">Email</label>
+        <input type="text" id="username" name="username" placeholder="Email" required autofocus />
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Password" required />
+        <div class="forgot-password">
+          <a href="users/index.php#myModal" data-toggle="modal">Forgot Password?</a>
+        </div>
+        <button type="submit" name="submit">Sign In</button>
+      </form><br>
+      <div class="forgot-password">
+          <a href="http://localhost/Complaint Management System/users/registration.php">New Student?</a>
+        </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Federal Polytechnic Ayede
+  </footer>
+
+  <script src="js/jquery.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+
+</html>
